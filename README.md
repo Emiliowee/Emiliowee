@@ -12,7 +12,7 @@ Trabajo en la parte donde el software toca la operación real de un negocio: sen
 
 ### Proyectos
 
-**[My-LittleBazar](https://github.com/Emiliowee/My-LittleBazar)** — Punto de venta e inventario de escritorio para un bazar real en Navojoa. Electron · React · SQLite.
+**[My-LittleBazar](https://github.com/Emiliowee/My-LittleBazar) (privado)** — Punto de venta e inventario de escritorio para un bazar real en Navojoa. Electron · React · SQLite.
 
 La dueña no tenía nada: le recomendé qué computadora, impresora térmica, impresora de etiquetas y lector comprar, y construí el sistema alrededor de su forma de trabajar (precios por categoría y marca, cajas por lote, fiado en libreta). Lo probé en la tienda con su hardware y documenté 10 fallas reproducibles —ticket girado, el lector perdía el foco, la interfaz se rompía con el escalado de Windows— y recomendé no liberarlo hasta cerrarlas.
 

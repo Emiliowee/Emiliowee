@@ -22,9 +22,7 @@ La dueña no tenía nada: le recomendé qué computadora, impresora térmica, im
 
 ---
 
-### Cómo trabajo
 
-Uso asistentes de IA para escribir código, como se trabaja hoy. Lo que sostengo es el criterio: qué problema resuelve cada parte, dónde vive, cómo se rompe, cómo se prueba y cuándo algo **no** está listo para entregarse.
 
 ---
 
